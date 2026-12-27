@@ -5,7 +5,7 @@
 layout: home
 ---
 
-# 🏫 IES Alisal
+![Campus IES Alisal](/assets/campus.jpg)
 
 **Bienvenido al Instituto de Enseñanza Secundaria Alisal**
 
@@ -41,5 +41,3 @@ Santander, Cantabria
 - Sistemas Microinformáticos y Redes
 
 También ofrecemos ESO, Bachillerato, Formación Profesional Básica y Cursos de Especialización.
-
-
