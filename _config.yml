@@ -34,7 +34,7 @@ url: "https://iesalisal.github.io" # the base hostname & protocol for your site
 github_username: iesalisal
 location: "Santander. Cantabria"
 blog_url: "https://www.educantabria.es/web/ies-alisal"
-edu_portal: "http://portaleducativo.educantabria.es/web/ies-alisal"
+edu_center: "https://www.educantabria.es/centros/buscador-de-centros/39013101-ies-alisal"
 
 # Build settings
 theme: minima
