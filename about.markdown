@@ -16,10 +16,12 @@ permalink: /about/
 
 ### Enlaces de interés
 
-- 🌐 [Portal Educativo de Cantabria - IES Alisal](http://portaleducativo.educantabria.es/web/ies-alisal)
+- 🔍 [Buscador de Centros - IES Alisal](https://www.educantabria.es/centros/buscador-de-centros/39013101-ies-alisal)
 - 🎓 [Educantabria - IES Alisal](https://www.educantabria.es/web/ies-alisal)
 - 💻 [GitHub - IES Alisal](https://github.com/IESAlisal)
 - 📋 [Programaciones FP - Plataforma de gestión curricular](https://profp.iesalisal.es/bienvenida)
+- 📸 [Instagram](https://www.instagram.com/iesalisal/?hl=es)
+- 🎥 [YouTube](https://www.youtube.com/@iesalisal3585)
 
 ---
 
