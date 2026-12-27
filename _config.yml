@@ -30,9 +30,11 @@ description: >- # this means to ignore newlines until "baseurl:"
     - Cursos de Especialización
     
 baseurl: "" # the subpath of your site, e.g. /blog
-url: "http://portaleducativo.educantabria.es/web/ies-alisal" # the base hostname & protocol for your site, e.g. http://portaleducativo.educantabria.es/web/ies-alisal
-twitter_username: iesalisal
-github_username:  iesalisal
+url: "https://iesalisal.github.io" # the base hostname & protocol for your site
+github_username: iesalisal
+location: "Santander. Cantabria"
+blog_url: "https://www.educantabria.es/web/ies-alisal"
+edu_portal: "http://portaleducativo.educantabria.es/web/ies-alisal"
 
 # Build settings
 theme: minima

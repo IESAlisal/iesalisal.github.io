@@ -4,3 +4,20 @@
 
 layout: home
 ---
+
+# 🏫 IES Alisal
+
+**Bienvenido al Instituto de Enseñanza Secundaria Alisal**
+
+## 📍 Ubicación
+Santander, Cantabria
+
+## 📧 Contacto
+[ies.alisal@educantabria.es](mailto:ies.alisal@educantabria.es)
+
+## 🔗 Enlaces útiles
+
+- [🌐 Portal Educativo](http://portaleducativo.educantabria.es/web/ies-alisal)
+- [🎓 Educantabria](https://www.educantabria.es/web/ies-alisal)
+- [💻 GitHub](https://github.com/IESAlisal)
+
