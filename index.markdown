@@ -20,4 +20,26 @@ Santander, Cantabria
 - [🌐 Portal Educativo](http://portaleducativo.educantabria.es/web/ies-alisal)
 - [🎓 Educantabria](https://www.educantabria.es/web/ies-alisal)
 - [💻 GitHub](https://github.com/IESAlisal)
+- [📋 Programaciones FP](https://profp.iesalisal.es/bienvenida)
+
+## 📚 Oferta académica
+
+**Ciclos Formativos:**
+
+### Administración y Gestión
+- Asistencia a la Dirección
+- Gestión Administrativa
+
+### Imagen Personal
+- Estética Integral y Bienestar
+- Estética y Belleza
+- Peluquería y Estética
+
+### Informática y Comunicaciones
+- Administración de Sistemas Informáticos en Red
+- Ciberseguridad en Entornos de las Tecnologías de la Información
+- Sistemas Microinformáticos y Redes
+
+También ofrecemos ESO, Bachillerato, Formación Profesional Básica y Cursos de Especialización.
+
 
